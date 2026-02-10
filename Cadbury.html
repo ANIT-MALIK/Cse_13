@@ -3,83 +3,124 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="viewport" content="thos page have discription about cardbury">
-    <title>cadbury</title>
+    <meta name="description" content="This page provides information about Cadbury, its history, products, and company background.">
+    <title>Cadbury</title>
     <link rel="stylesheet" href="cardbury.css">
+    <style>
+        body {
+            background-color: rgb(181, 138, 219);
+            color: white;
+            margin: 30px;
+            font-family: Arial, sans-serif;
+        }
+        h1, h2 {
+            color: blueviolet;
+        }
+        hr {
+            border: 1px solid black;
+            margin: 10px 0;
+        }
+        .left {
+            color: blueviolet;
+            margin: 20px 0;
+        }
+        select {
+            background-color: rgb(199, 162, 231);
+            padding: 5px;
+            border-radius: 5px;
+        }
+        span {
+            color: blueviolet;
+            font-style: italic;
+            text-decoration: underline;
+            text-transform: capitalize;
+        }
+        .right {
+            float: right;
+            margin: 0 0 10px 10px;
+        }
+        .container {
+            color: black;
+            margin-top: 20px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        /* Make the header image smaller and responsive */
+        .header-img {
+            max-width: 80%; /* 80% of container width */
+            height: auto;   /* keep aspect ratio */
+            display: block; /* remove inline gaps */
+            margin: 0 auto 20px auto; /* center with bottom margin */
+            border-radius: 10px; /* optional: subtle rounded corners */
+        }
+        main {
+            margin-top: 30px;
+        }
+        article {
+            margin-bottom: 30px;
+        }
+    </style>
 </head>
 <body>
 
-    <img height="200px"width="950px"  src="https://ksassets.timeincuk.net/wp/uploads/sites/46/2019/02/New-Project-47.jpg" alt="chocolate image">
-    <p id="para">
-    <span>
-"A glass and a half of full cream milk in every half pound"</span></p>
+    <!-- Header image -->
+    <img src="https://ksassets.timeincuk.net/wp/uploads/sites/46/2019/02/New-Project-47.jpg" alt="Cadbury chocolate" class="header-img">
+
+    <!-- Quote -->
+    <p id="para"><span>"A glass and a half of full cream milk in every half pound"</span></p>
+
+    <!-- Page title -->
     <h1><i>Cadbury</i></h1>
-    <hr color="black" text-align="centre">
+    <hr>
+
+    <!-- Introduction -->
     <p>
-This article is about the chocolate company. For other uses, see <a href="https://en.wikipedia.org/wiki/Cadbury_(disambiguation)" color="blue">Cadbury (disambiguation)</a>
-</p>
-<p>
-<b>Cadbury</b>, formerly <b>Cadbury's</b> and <b>Cadbury Schweppes</b>, is a British multinational confectionery company owned by Mondelez International (spun off from Kraft Foods) since 2010. It is the second-largest confectionery brand in the world, after Mars.[3] Cadbury is internationally headquartered in Greater London, and operates in more than 50 countries worldwide. It is known for its Dairy Milk chocolate, the Creme Egg and Roses selection box, and many other confectionery products. One of the best-known British brands, in 2013 The Daily Telegraph named Cadbury among Britain's most successful exports.[4]
-
-
+        This article is about the chocolate company. For other uses, see 
+        <a href="https://en.wikipedia.org/wiki/Cadbury_(disambiguation)" style="color:blue;">Cadbury (disambiguation)</a>.
     </p>
+    <p>
+        <b>Cadbury</b>, formerly <b>Cadbury's</b> and <b>Cadbury Schweppes</b>, is a British multinational confectionery company owned by Mondelez International (spun off from Kraft Foods) since 2010. It is the second-largest confectionery brand in the world, after Mars. Cadbury is headquartered in Greater London and operates in more than 50 countries. Famous products include Dairy Milk chocolate, the Creme Egg, and Roses selection boxes.
+    </p>
+
+    <!-- Dropdown navigation -->
     <div class="left">
-        <input type="checkbox" id="content" value="content">
-        <label for="content">see content</label>
-        <select name="content">
-            <option><a href="https://www.bing.com/search?q=Cadbury+History&filters=dtbk:%22MCFvdmVydmlldyFIaXN0b3J5ITk3YzlhM2MxLTY3YzYtZTExMi0xNzYyLWQwOGExN2E2MjE2OA%3d%3d%22+sid:%2297c9a3c1-67c6-e112-1762-d08a17a62168%22&FORM=DEPNAV">History</a></option>
-            <option><a href="https://www.bing.com/search?q=Cadbury+Products&filters=dtbk:%22MCFvdmVydmlldyFQcm9kdWN0cyE5N2M5YTNjMS02N2M2LWUxMTItMTc2Mi1kMDhhMTdhNjIxNjg%3d%22+sid:%2297c9a3c1-67c6-e112-1762-d08a17a62168%22&FORM=DEPNAV">Products</a></option>
-            <option>operation</option>
+        <label for="content">See content:</label>
+        <select id="content" name="content" onchange="if(this.value) window.location.href=this.value;">
+            <option value="">Select</option>
+            <option value="https://www.bing.com/search?q=Cadbury+History">History</option>
+            <option value="https://www.bing.com/search?q=Cadbury+Products">Products</option>
+            <option value="https://www.bing.com/search?q=Cadbury+Operations">Operations</option>
         </select>
     </div>
 
-    <div >
-        Cadbury was founded in 1824 in Birmingham, England, by John Cadbury (1801–1889), a Quaker who sold tea, coffee and drinking chocolate.[1] Cadbury developed the business with his brother Benjamin, followed by his sons Richard and George. George developed the Bournville estate, a model village designed to give the company's workers improved living conditions. Dairy Milk chocolate, introduced by George Jr in 1905, used a higher proportion of milk in the recipe than rival products. By 1914, it was the company's best-selling product. Successive members of the Cadbury family have made innovations with chocolate products. Cadbury, Rowntree's and Fry's were the big three British confectionery manufacturers throughout much of the 19th and 20th centuries.[5]
+    <!-- Introduction section -->
+    <section>
+        <h2>Introduction</h2>
+        <p>
+            Cadbury was founded in 1824 in Birmingham, England, by John Cadbury, a Quaker who sold tea, coffee, and drinking chocolate. He developed the business with his brother Benjamin and later with his sons Richard and George. George Jr introduced Dairy Milk chocolate in 1905, which quickly became the company’s best-selling product.
+        </p>
+    </section>
 
-    </div>
-    <ahead>
-        <h1>introduction</h1>
-       Cadbury, formerly Cadbury's and Cadbury Schweppes, is a British multinational confectionery company owned by Mondelez International (spun off from Kraft Foods) since 2010. It is the second-largest confectionery brand in the world, after Mars.[3] Cadbury is internationally headquartered in Greater London, and operates in more than 50 countries worldwide. It is known for its Dairy Milk chocolate, the Creme Egg and Roses selection box, and many other confectionery products. One of the best-known British brands, in 2013 The Daily Telegraph named Cadbury among Britain's most successful exports.[4]
-    </ahead>
-    <p>Cadbury was founded in 1824 in Birmingham, England, by John Cadbury (1801–1889), a Quaker who sold tea, coffee and drinking chocolate.[1] Cadbury developed the business with his brother Benjamin, followed by his sons Richard and George. George developed the Bournville estate, a model village designed to give the company's workers improved living conditions. Dairy Milk chocolate, introduced by George Jr in 1905, used a higher proportion of milk in the recipe than rival products. By 1914, it was the company's best-selling product. Successive members of the Cadbury family have made innovations with chocolate products. Cadbury, Rowntree's and Fry's were the big three British confectionery manufacturers throughout much of the 19th and 20th centuries.[5]</p>
-    
-    
+    <!-- Main content -->
     <main>
         <article>
-    <div class="right">
-    <img src="https://media1.tenor.com/m/JB-t3v8V-XQAAAAC/cadbury-dairy-milk.gif">
-    </div>
-    <p>
-        <h2>History</h2>
-        <hr color="black" text_align="cenre">
-        <b>Main article: History of Cadbury</b>
+            <div class="right">
+                <img src="https://media1.tenor.com/m/JB-t3v8V-XQAAAAC/cadbury-dairy-milk.gif" alt="Cadbury Dairy Milk pouring chocolate">
+            </div>
+            <h2>History</h2>
+            <hr>
+            <p><b>Main article:</b> History of Cadbury</p>
+            <p>
+                John Cadbury began selling tea, coffee, and drinking chocolate in 1824. He expanded into cocoa and chocolate production and partnered with his brother Benjamin in 1847. Cadbury introduced chocolate bars in 1849, and by 1854, the company had received a royal warrant from Queen Victoria. The company experienced decline but was revived under John’s sons Richard and George in 1861, who improved quality and shifted focus to chocolate products.
+            </p>
+            <div class="container">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Cadbury_Factory%2C_Bournville_-_geograph.org.uk_-_1266844.jpg" alt="Cadbury Factory, Bournville" height="120" width="100">
+                <p>Cadbury Factory, Bournville (pictured in 2009) located in Birmingham, England.</p>
+            </div>
+        </article>
+    </main>
 
-        On 4 March 1824, John Cadbury, a Quaker, began selling tea, coffee and drinking chocolate in Bull Street in Birmingham, England.[1][11][12] From 1831, he moved into the production of a variety of cocoa and drinking chocolates, made in a factory in Bridge Street and sold mainly to the wealthy because of the high cost of production.[13] In 1842, he started selling chocolate for eating, perhaps the first in Britain.[14] In 1847, John Cadbury became a partner with his brother Benjamin and the company became known as "Cadbury Brothers".[13] In 1847, Cadbury's competitor Fry's of Bristol produced the first chocolate bar (which would be mass-produced as Fry's Chocolate Cream in 1866).[15] Cadbury introduced his brand of the chocolate bar in 1849, and that same year, Cadbury and Fry's chocolate bars were displayed publicly at a trade fair in Bingley Hall, Birmingham.[16] The Cadbury brothers opened an office in London, and, in 1854, they received the royal warrant as manufacturers of chocolate and cocoa to Queen Victoria.[6][7] The company went into decline in the late 1850s.[13]
-
-        
-
-
-    </p>
-    <p>
-        John Cadbury's sons Richard and George took over the business in 1861.[12] At the time of the takeover, the business was in rapid decline: the number of employees had reduced from 20 to 11, and the company was losing money.[12] By 1866, Cadbury was profitable again.[12] The brothers had turned around the business by moving the focus from tea and coffee to chocolate, and by increasing the quality of their products.[12]
-    </p>
-<div class="container">
-    <img height="120px" width="100px" src="https://upload.wikimedia.org/wikipedia/commons/2/20/Cadbury_Factory%2C_Bournville_-_geograph.org.uk_-_1266844.jpg">
-    Cadbury Factory, Bournville (pictured in 2009) is located on the south side of Birmingham, England.
-</div>
-</article>
-
-</main>
-
-
-
-
-
-
-
-
-
-    <script src="script.js"></script>
-    
 </body>
 </html>
