@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>School Result</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+
+        table {
+            margin: 20px auto;
+            border-collapse: collapse;
+            width: 70%;
+            background-color: white;
+        }
+
+        caption {
+            font-size: 22px;
+            font-weight: bold;
+            padding: 10px;
+        }
+
+        th, td {
+            border: 2px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .pass {
+            color: green;
+            font-weight: bold;
+        }
+
+        .fail {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <table>
+        <caption>Class 10 - Annual Exam Result 2026</caption>
+
+        <!-- Table Header -->
+        <tr>
+            <th rowspan="2">Roll No</th>
+            <th rowspan="2">Student Name</th>
+            <th colspan="3">Marks</th>
+            <th rowspan="2">Total</th>
+            <th rowspan="2">Result</th>
+        </tr>
+
+        <tr>
+            <th>Math</th>
+            <th>Science</th>
+            <th>English</th>
+        </tr>
+
+        <!-- Student 1 -->
+        <tr>
+            <td>101</td>
+            <td>Ankit</td>
+            <td>85</td>
+            <td>78</td>
+            <td>88</td>
+            <td>251</td>
+            <td class="pass">Pass</td>
+        </tr>
+
+        <!-- Student 2 -->
+        <tr>
+            <td>102</td>
+            <td>Riya</td>
+            <td>92</td>
+            <td>81</td>
+            <td>79</td>
+            <td>252</td>
+            <td class="pass">Pass</td>
+        </tr>
+
+        <!-- Student 3 -->
+        <tr>
+            <td>103</td>
+            <td>Mohit</td>
+            <td>40</td>
+            <td>35</td>
+            <td>50</td>
+            <td>125</td>
+            <td class="fail">Fail</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
